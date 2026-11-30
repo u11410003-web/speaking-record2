@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>演講心得與紀錄｜走一條沒被定義的路：地科人的職涯求生筆記與跨界冒險之旅</title>
+  <style>
+    :root {
+      --bg-page: #f4f6f9;
+      --bg-card: #ffffff;
+      --primary: #0f2942;
+      --primary-light: #1e4068;
+      --accent: #d97706;
+      --accent-bg: #fffbeb;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+      --font-sans: "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", -apple-system, sans-serif;
+      --font-mono: "JetBrains Mono", Consolas, Monaco, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.8;
+    }
+
+    /* 頁首橫幅 */
+    header.hero {
+      background: linear-gradient(135deg, #0b1e33 0%, #16375b 65%, #1f4b7a 100%);
+      color: #ffffff;
+      padding: 2.75rem 1.5rem 2.4rem;
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .hero-inner {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.2rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.85rem;
+      letter-spacing: 0.03em;
+    }
+
+    header.hero h1 {
+      font-size: clamp(1.5rem, 3vw, 2.15rem);
+      font-weight: 800;
+      line-height: 1.35;
+      margin-bottom: 0.5rem;
+    }
+
+    header.hero .subtitle {
+      font-size: 1.05rem;
+      color: #cbd5e1;
+      margin-bottom: 1.25rem;
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: 0.9rem;
+      color: #e2e8f0;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      padding-top: 0.95rem;
+    }
+
+    .meta-bar strong {
+      color: #fbbf24;
+    }
+
+    /* 頂部快速導覽列 */
+    nav.navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+    }
+
+    .navbar-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0.7rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--primary);
+      padding: 0.4rem 0.9rem;
+      border-radius: 8px;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .nav-links a:hover {
+      background: #eef2f6;
+    }
+
+    .nav-links a.primary-link {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .nav-links a.primary-link:hover {
+      background: var(--primary-light);
+    }
+
+    /* 主內容容器 */
+    main.container {
+      max-width: 980px;
+      margin: 2rem auto 4rem;
+      padding: 0 1.5rem;
+    }
+
+    .section-title {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 1rem;
+      padding-left: 0.85rem;
+      border-left: 5px solid var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .section-title span {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    /* =========================================
+       第一部分：演講心得樣式（供您直接編輯 HTML 內容）
+       ========================================= */
+    section.reflection-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 3rem;
+      box-shadow: var(--shadow);
+    }
+
+    .author-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.75rem 1.15rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .author-info strong {
+      color: var(--primary);
+    }
+
+    .reflection-body h3 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin: 1.35rem 0 0.5rem;
+    }
+
+    .reflection-body h3:first-child {
+      margin-top: 0;
+    }
+
+    .reflection-body p {
+      margin-bottom: 1rem;
+      font-size: 1.02rem;
+      color: #273449;
+      text-align: justify;
+    }
+
+    .reflection-body blockquote {
+      background: var(--accent-bg);
+      border-left: 4px solid var(--accent);
+      padding: 0.85rem 1.15rem;
+      border-radius: 0 8px 8px 0;
+      margin: 1rem 0;
+      color: #78350f;
+      font-size: 0.96rem;
+    }
+
+    /* =========================================
+       第二部分：演講內容紀錄卡片樣式
+       ========================================= */
+    .toc-box {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.35rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+      font-size: 0.88rem;
+    }
+
+    .toc-box a {
+      color: var(--primary-light);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .toc-box a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    article.chapter-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+
+    .chap-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      border-bottom: 2px solid #f1f5f9;
+      padding-bottom: 0.85rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .chap-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: #fef3c7;
+      padding: 0.15rem 0.6rem;
+      border-radius: 6px;
+      margin-bottom: 0.3rem;
+    }
+
+    .chap-header h3 {
+      font-size: 1.22rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .slide-badge {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    article.chapter-card h4 {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 1.1rem 0 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    article.chapter-card h4::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 15px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+
+    article.chapter-card ul {
+      padding-left: 1.4rem;
+      margin-bottom: 0.75rem;
+    }
+
+    article.chapter-card li {
+      margin-bottom: 0.45rem;
+      color: #334155;
+    }
+
+    .formula-box {
+      background: #0f172a;
+      color: #f8fafc;
+      font-family: var(--font-mono);
+      padding: 0.95rem 1.2rem;
+      border-radius: 8px;
+      margin: 0.9rem 0;
+      font-size: 0.95rem;
+      border-left: 4px solid var(--accent);
+      overflow-x: auto;
+    }
+
+    .formula-box small {
+      display: block;
+      font-family: var(--font-sans);
+      color: #94a3b8;
+      margin-top: 0.35rem;
+      font-size: 0.84rem;
+    }
+
+    .note-box {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-left: 4px solid var(--accent);
+      padding: 0.85rem 1.1rem;
+      border-radius: 8px;
+      margin: 0.9rem 0;
+      font-size: 0.94rem;
+      color: #78350f;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 0.9rem 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    th {
+      background: #f1f5f9;
+      color: var(--primary);
+      font-weight: 700;
+      padding: 0.65rem 0.5rem;
+      border-bottom: 2px solid var(--border);
+    }
+
+    td {
+      padding: 0.55rem 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .tag-pill {
+      display: inline-block;
+      background: #e2e8f0;
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.15rem 0.55rem;
+      border-radius: 6px;
+      margin: 0.15rem 0.2rem;
+    }
+
+    @media print {
+      nav.navbar, .toc-box {
+        display: none;
+      }
+      body {
+        background: #ffffff;
+      }
+      section.reflection-card, article.chapter-card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 頁首：演講基本資訊 -->
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="badge">地球科學專題演講紀錄與心得</span>
+      <h1>走一條沒被定義的路：地科人的職涯求生筆記與跨界冒險之旅</h1>
+      <p class="subtitle">OFF THE MAP — A Geo-Person's Career Survival Notes and Crossover Journey</p>
+      <div class="meta-bar">
+        <div><strong>主講人：</strong>王禹翔（永聯物流開發 ALP 資料科學家／專案副理）</div>
+        <div><strong>日期地點：</strong>2026-11-25 @ 臺北市立大學 (UTaipei)</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 快速跳轉導覽列 -->
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <div class="nav-links">
+        <a href="#reflection" class="primary-link">一、演講心得</a>
+        <a href="#lecture-notes">二、演講內容紀錄</a>
+      </div>
+      <div class="nav-links">
+        <a href="#chap-0">講者背景</a>
+        <a href="#chap-1">Ch.1 軌跡</a>
+        <a href="#chap-2">Ch.2 定位</a>
+        <a href="#chap-3">Ch.3 導航</a>
+        <a href="#chap-4">Ch.4 留痕</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- =====================================================================
+         ★★★ 演講心得區：請直接在下方 HTML 標籤內輸入或修改您的演講心得 ★★★
+         ===================================================================== -->
+    <section id="reflection" class="reflection-card">
+      <div class="section-title">
+        一、演講心得
+        <span>（直接編輯 HTML 原始碼中此區塊的文字即可）</span>
+      </div>
+
+      <!-- 撰寫人資訊 -->
+      <div class="author-info">
+        <div><strong>撰寫人：</strong>謝承璋</div>
+        <div><strong>學號／系級：</strong>U11410003/地生二</div>
+        <div><strong>課程名稱：</strong>地球科學專題演講</div>
+      </div>
+
+      <!-- 心得內文：已為您預留段落架構，可直接修改或增減 -->
+      <div class="reflection-body">
+        <h3>1. 演講整體收穫與跨界啟發</h3>
+        <p>
+          身為同時接觸地球科學與生命科學課程的「地生系」學生，過去在修習地質、氣象、遙測與分子生物、生態等跨領域科目時，常會產生「好像每樣都會一點，卻又擔心不夠專精」的職涯迷惘。聆聽王禹翔學長從中正地環、氣象署地震測報中心，一路跨足興創知能、iRent（和雲行動服務）到永聯物流開發（ALP）的職涯故事後，讓我重新看見自身課程背景的獨特價值——地科與生科共同訓練的「實地觀測、時空尺度感知與數據分析」能力，正是將來跨足資料科學與商業應用時最穩固的底層基礎。
+        </p>
+
+        <h3>2. 對 AI 時代學習與自我定位的反思</h3>
+        <p>
+          學長提到「AI 是放大器，放大的其實是已經存在的東西」，這句話令我印象深刻。在生成式 AI 讓寫程式、做簡報與資料處理變得更加快速的時代，工程門檻雖然降低了，但判斷產出結果「合不合理」的物理直覺與領域知識（Domain Knowledge）反而更加無可取代。未來在學期間，我也希望透過專題實作與日常筆記，持續為自己的學習過程留下具體的探索痕跡，培養主動思考與驗證數據的習慣。
+        </p>
+
+        <blockquote>
+          「跨領域不是否定過去，而是帶著既有的專業，換個戰場解決問題；在學期間能留下什麼探索的痕跡，比以往任何時候都更重要。」
+        </blockquote>
+      </div>
+    </section>
+    <!-- ======================= 演講心得區結束 ======================= -->
+
+
+    <!-- =====================================================================
+         第二部分：演講內容完整紀錄（共 22 頁簡報彙整）
+         ===================================================================== -->
+    <section id="lecture-notes">
+      <div class="section-title">
+        二、演講內容紀錄
+        <span>依據演講四大主軸完整整理（Slides 1–22）</span>
+      </div>
+
+      <!-- 章節目錄 -->
+      <div class="toc-box">
+        <strong>章節快速跳轉：</strong>
+        <a href="#chap-0">講者經歷與核心脈絡</a>
+        <a href="#chap-1">1. 軌跡：所以這是一條什麼樣的路？</a>
+        <a href="#chap-2">2. 定位：時不時確認一下手上有什麼？</a>
+        <a href="#chap-3">3. 導航：AI 來了，是明燈還是迷霧？</a>
+        <a href="#chap-4">4. 留痕：自己就是最好的引路人</a>
+      </div>
+
+      <!-- 講者背景總覽 -->
+      <article id="chap-0" class="chapter-card">
+        <div class="chap-header">
+          <div>
+            <span class="chap-tag">Overview &amp; Bio</span>
+            <h3>講者背景與演講四大主軸</h3>
+          </div>
+          <span class="slide-badge">Slides 1–3</span>
+        </div>
+        <p><strong>背景簡介：</strong>畢業於中正大學地球與環境科學系，自稱「一個什麼都碰一點的地科人」。雖然職涯軌跡看似離開傳統地科領域，但每一步都與過去累積的空間資訊與數據能力息息相關。</p>
+        <p style="margin-top: 0.4rem;">
+          <strong>核心關鍵字：</strong>
+          <span class="tag-pill">#路徑優化</span>
+          <span class="tag-pill">#空間資訊</span>
+          <span class="tag-pill">#數據治理</span>
+          <span class="tag-pill">#行為分析</span>
+        </p>
+
+        <h4>職涯歷程一覽</h4>
+        <ul>
+          <li><strong>中正地環系／中央太遙中心：</strong>學術研究與遙測基礎訓練。</li>
+          <li><strong>中央氣象署地震測報中心：</strong>擔任助理研究員。</li>
+          <li><strong>興創知能：</strong>擔任課長／專案經理。</li>
+          <li><strong>和雲行動服務（iRent）：</strong>擔任大數據工程師／分析師。</li>
+          <li><strong>永聯物流開發（ALP）：</strong>現任資料科學家／專案副理。</li>
+        </ul>
+
+        <h4>演講四大主題架構</h4>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>航行階段</th>
+                <th>核心提問</th>
+                <th>探討重點</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>① 軌跡</strong></td>
+                <td>所以這是一條什麼樣的路？</td>
+                <td>產、官、學三階段轉換，以及學術一人多工與企業專業分工的差異。</td>
+              </tr>
+              <tr>
+                <td><strong>② 定位</strong></td>
+                <td>時不時確認一下手上有什麼？</td>
+                <td>盤點地科與生科修課地圖，提煉「多維度時空資料專家」的核心競爭力。</td>
+              </tr>
+              <tr>
+                <td><strong>③ 導航</strong></td>
+                <td>AI 來了，是明燈還是迷霧？</td>
+                <td>AI 時代的角色模糊化、單人變團隊，以及驗收成果所需的物理直覺。</td>
+              </tr>
+              <tr>
+                <td><strong>④ 留痕</strong></td>
+                <td>自己就是最好的引路人</td>
+                <td>對抗資訊焦慮（Infobesity），透過動手實作與記錄留下學習軌跡。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <!-- 第一章 -->
+      <article id="chap-1" class="chapter-card">
+        <div class="chap-header">
+          <div>
+            <span class="chap-tag">Chapter 01｜軌跡</span>
+            <h3>所以這是一條什麼樣的路？</h3>
+          </div>
+          <span class="slide-badge">Slides 4–9</span>
+        </div>
+
+        <h4>一條軌跡、三個航點（產官學思維大不同）</h4>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>階段</th>
+                <th>經歷單位</th>
+                <th>核心工作內容</th>
+                <th>組織與客戶最在乎的問題</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>學術研究期</strong></td>
+                <td>中正地環、太遙中心、氣象署地震中心</td>
+                <td>即時資料傳輸、地表變形分析、地震前兆研究</td>
+                <td>資料如何取得？數據可信嗎？這個現象怎麼解釋？（<strong>講求資料的使用</strong>）</td>
+              </tr>
+              <tr>
+                <td><strong>政府專案期</strong></td>
+                <td>興創知能</td>
+                <td>資訊系統開發、模型設計應用、尋找解決方案</td>
+                <td>這個案子怎麼交付？怎麼驗收？符不符合規範？（<strong>期待技術要落地</strong>）</td>
+              </tr>
+              <tr>
+                <td><strong>商業應用期</strong></td>
+                <td>和雲行動服務（iRent）、永聯物流開發（ALP）</td>
+                <td>駕駛行為研究、商業標籤應用、配送路線優化</td>
+                <td>這件事能不能省成本？增加營收？明天就能用嗎？（<strong>得要能轉化應用</strong>）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="note-box">
+          <strong>不變的底層，不同的期待：</strong>GPS（全球定位）、GIS（地理資訊系統）與 RS（遙測）始終是不變的底層工具。<strong>跨領域不是否定過去，而是帶著既有的專業，換個戰場解決問題。</strong>
+        </div>
+
+        <h4>從地科人變成資料人：組織分工與日常節奏</h4>
+        <ul>
+          <li><strong>學術研究（一人多工）：</strong>從取得資料、資料前處理、模型訓練、模型評估到決策應用，通常由一個人或少數兩三人包辦整條流程。</li>
+          <li><strong>商業應用（專業拆解分工）：</strong>同一條數據流程被細分為爬蟲工程師、資料庫工程師、資料工程師、資料分析師、資料科學家、機器學習工程師、商業分析師，以及專案管理師、系統分析師、系統架構師與軟體工程師等角色協作。</li>
+          <li><strong>資料人的日常五步驟：</strong>接需求 → 洗資料 → 看排程 → 寫程式 → 畫圖表。在 AI 尚未介入前，<strong>「洗資料（資料清理與前處理）」</strong>往往是最耗費時間的環節。</li>
+        </ul>
+      </article>
+
+      <!-- 第二章 -->
+      <article id="chap-2" class="chapter-card">
+        <div class="chap-header">
+          <div>
+            <span class="chap-tag">Chapter 02｜定位</span>
+            <h3>時不時確認一下手上有什麼？</h3>
+          </div>
+          <span class="slide-badge">Slides 10–13</span>
+        </div>
+
+        <h4>從修課地圖找到跨學科共通點</h4>
+        <p>面對「地球科學（地質、氣象、衛星遙測、地震、氣候、海洋）」與「生命科學（生化、脊椎動物、植物生理、海洋生物、分子生物、動物行為）」並行的修課背景，學生常產生「好像都會一點、卻不夠專精」的焦慮。但若將兩者與共同核心（普物普化、全球環境變遷、GIS、資料處理分析、基礎生態學、環境影響評估）並置，就能看見四大核心交集：</p>
+        <ul>
+          <li><strong>實地觀測（Field Observation）：</strong>直接面對真實自然環境採樣與量測的經驗。</li>
+          <li><strong>時間 vs. 空間尺度（Time vs. Space）：</strong>同時理解時間序列演變與空間分布變異的雙重視角。</li>
+          <li><strong>資料處理（Data Processing）：</strong>處理異質、不完整且帶有雜訊的真實觀測資料。</li>
+          <li><strong>數據分析（Data Analysis）：</strong>從複雜現象中歸納規律與因果關聯。</li>
+        </ul>
+
+        <div class="formula-box">
+          核心定位：地科人應該都可以是個「多維度時空資料專家」
+          <small>一般工程師擅長按規格寫演算法，但常缺乏對實體世界物理規律與真實時空資料的感知；當產品要落地、服務要與人接觸、城市走向智慧化時，最需要看得懂自然現象與時空變化的地科人。</small>
+        </div>
+
+        <h4>選擇比你想的還多：只要能與實體世界接軌，都有位置</h4>
+        <ul>
+          <li><strong>傳統與環境工程領域：</strong>環境、水利、工程顧問、測量、農業、土木、營建、林業、防災、水保、政府部門、航測、地震、氣象、能源。</li>
+          <li><strong>新興商業與科技應用：</strong>教育、旅遊、交通、物流、國營事業、運輸、行銷、資訊、永續（ESG）、GIS 軟體服務（PAAS / DAAS / SAAS / WEB / APP）。</li>
+        </ul>
+      </article>
+
+      <!-- 第三章 -->
+      <article id="chap-3" class="chapter-card">
+        <div class="chap-header">
+          <div>
+            <span class="chap-tag">Chapter 03｜導航</span>
+            <h3>AI 來了，是明燈還是迷霧？</h3>
+          </div>
+          <span class="slide-badge">Slides 14–18</span>
+        </div>
+
+        <h4>AI 讓角色變模糊：從一個人變成一個團隊</h4>
+        <ul>
+          <li><strong>工具生態全面滲透：</strong>大型語言模型（ChatGPT、Gemini、Claude、Perplexity、DeepSeek、Copilot、Grok、Meta AI）與各類生產力工具結合，讓<strong>「一個人、一台電腦、加上足夠的 AI token」</strong>就能在多種職能間快速切換：</li>
+          <li><strong>一人多角協作：</strong>用 <strong>Notion</strong> 管專案（專案管理師）、用 <strong>Figma</strong> 做介面（前端工程師）、用 <strong>Gamma</strong> 做簡報（商業分析師）、用 <strong>Canva</strong> 做設計、用 <strong>Claude Code / Codex</strong> 寫程式（資料工程／分析／科學家），完成從提案發想、議題研究、建知識庫到程式開發的流程。</li>
+        </ul>
+
+        <h4>案例省思：東西能跑 ≠ 產出合理 ≠ 結果正確</h4>
+        <ul>
+          <li><strong>實務踩坑案例：</strong>請 AI 撰寫程式將店舖地址串接 API 轉換為經緯度，程式順利執行並交出座標；但將結果繪製在空間地圖上檢查時，卻發現多間不同店舖竟然重疊在同一個地點——原因是原始地址品質不佳，未事先提醒 AI 處理異常值，AI 也不會主動察覺空間邏輯錯誤。</li>
+          <li><strong>地科人的關鍵優勢：</strong>驗收 AI 成果需要對資料「合不合理」的空間與物理直覺，這正是長期處理野外與地球物理觀測數據的地科人骨子裡的優勢。</li>
+        </ul>
+
+        <div class="formula-box">
+          破碎的學習歷程 × AI ＝ 盲點被放大<br />
+          堅厚的學科基礎 × AI ＝ 效率被提升
+          <small>AI 其實是個「放大器」，它放大的永遠是你原本就已經擁有的東西；因此，在學期間能留下什麼紮實的基礎，變得比過去更加重要。</small>
+        </div>
+      </article>
+
+      <!-- 第四章 -->
+      <article id="chap-4" class="chapter-card">
+        <div class="chap-header">
+          <div>
+            <span class="chap-tag">Chapter 04｜留痕</span>
+            <h3>自己就是最好的引路人</h3>
+          </div>
+          <span class="slide-badge">Slides 19–22</span>
+        </div>
+
+        <h4>對抗「資訊焦慮（Infobesity）」與保留消化自主權</h4>
+        <ul>
+          <li><strong>什麼是資訊焦慮（Infobesity）：</strong>資訊量與產出速度遠超過大腦消化能力的狀態。AI 時代讓內容變得更多、更快（想法與建造者的門檻大幅降低），但人的注意力反而因此被稀釋、變得破碎。</li>
+          <li><strong>核心解方：</strong>提升對議題的掌握能力（越了解的議題，越有機會深度介入），並透過「留下學習的痕跡」來保留資訊消化的自主權。</li>
+        </ul>
+
+        <h4>現在就開始留下探索的痕跡（四步驟與行動載體）</h4>
+        <ul>
+          <li><strong>行動四循環：</strong>① 找個議題 → ② 深度對談 → ③ 動手實作 → ④ 記錄過程。</li>
+          <li><strong>做什麼都好，重點是產出可見的成果：</strong>無論是一份簡報、一篇文章、一支影片、一首音樂，或是一個網站（例如講者經營的「Bauhaus 包浩斯數據實驗室 Data Lab」），唯有親自探索並留下紀錄，才能累積出 AI 無法取代的「判斷合理性」直覺。</li>
+        </ul>
+      </article>
+    </section>
+
+  </main>
+
+</body>
+</html>
